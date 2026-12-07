@@ -15,6 +15,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1.Open the CAD software on the computer.
 
 2.Select the 3D modelling workspace. 
+
 3.Create a rectangular base using the Box command to form the 
 main camera body.
 <img width="641" height="361" alt="image" src="https://github.com/user-attachments/assets/5a006908-3d0a-4af3-a939-6f4bff4408d5" />
@@ -22,7 +23,8 @@ main camera body.
 4.Adjust the length, width, and height of the camera body.
 <img width="646" height="366" alt="image" src="https://github.com/user-attachments/assets/aca86cc2-1b50-4ff7-8385-136cc5187d5f" />
 
-5.Create a cylindrical shape using the Cylinder command. 
+5.Create a cylindrical shape using the Cylinder command.
+
 6.Place the cylinder on the front face of the camera to represent 
 the camera lens.
 <img width="646" height="370" alt="image" src="https://github.com/user-attachments/assets/fb630575-43ee-48b3-bf42-4e9cdea06f0b" />
@@ -40,11 +42,14 @@ components.
 <img width="650" height="369" alt="image" src="https://github.com/user-attachments/assets/826d1eb9-1390-4fca-82fb-ab4221d4a7b2" />
 
 10.Use Fillet or Chamfer commands to smooth the edges 
-wherever required. 
+wherever required.
+
 11.Apply suitable colours and materials to improve the 
-appearance. 
+appearance.
+
 12.Select the Isometric view to observe the complete 3D camera 
-model. 
+model.
+
 13.Save the completed design file and finish sketch
 <img width="642" height="325" alt="image" src="https://github.com/user-attachments/assets/94c0bc4b-f052-4923-add0-a2ec86376134" />
 
