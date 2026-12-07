@@ -12,7 +12,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
-1.Open the CAD software on the computer. 
+1.Open the CAD software on the computer.
+
 2.Select the 3D modelling workspace. 
 3.Create a rectangular base using the Box command to form the 
 main camera body.
