@@ -51,6 +51,7 @@ appearance.
 model.
 
 13.Save the completed design file and finish sketch
+
 <img width="642" height="325" alt="image" src="https://github.com/user-attachments/assets/94c0bc4b-f052-4923-add0-a2ec86376134" />
 
 
